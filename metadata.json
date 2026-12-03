@@ -1,0 +1,6 @@
+{
+  "name": "FolioNote",
+  "description": "A personal quick note workspace with tag organization, search, and account authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
